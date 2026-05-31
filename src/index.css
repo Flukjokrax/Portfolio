@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-github: #0d1117;
+  --color-card-github: #161b22;
+  --color-border-github: #30363d;
+  --color-text-github: #c9d1d9;
+  --color-muted-github: #8b949e;
+  --color-accent-github: #58a6ff;
+  --color-success-github: #39d353;
+  --color-salmon-github: #f78166;
+  --color-header-github: #010409;
+  
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+}

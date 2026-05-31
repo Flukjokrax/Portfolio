@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Portfolio & Analytics. Visualizer",
+  "description": "Interactive developer portfolio, repository analyzer, and AI-powered profile reviewer, preloading Flukjokrax with visual D3 charts and mock cybersecurity scans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
